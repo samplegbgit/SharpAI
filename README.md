@@ -1,0 +1,3 @@
+# SharpAI 
+
+Quick math solver.
